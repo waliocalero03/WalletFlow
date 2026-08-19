@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Appsettings development
+appsettings.Development.json
+
+# BBDD
+expenses.db
+expenses.db-shm
+expenses.db-wal
